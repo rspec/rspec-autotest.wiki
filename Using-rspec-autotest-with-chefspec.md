@@ -18,4 +18,4 @@ Autotest.add_hook :initialize do |at|
 end
 ```
 
-_(No docs found for modifying the .autotest file or for add_hoook method.  Please add them if you know.)_
+_(No docs found for modifying the .autotest file or for add_hook method.  Please add them if you know.)_
